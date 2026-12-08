@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int calculateBranchTotal(int sales[][4],int branch)
+{
+    int total_sales = 0;
+
+    for(int j = 0;j < 4;j++)
+    {
+        total_sales += sales[branch][j];
+    }
+    return total_sales;
+}
+
+int main()
+{
+    int sales[3][4] =
+    {
+        {12,8,15 ,5},
+        {7,10,6,9},
+        {20,4,11,13}
+    };
+
+    int result;
+    int branch = 1;
+
+    result = calculateBranchTotal(sales,branch);
+
+    printf("Branch %d total sales:%d\n",branch,result);
+
+    return 0;
+}
